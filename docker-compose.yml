@@ -1,0 +1,7 @@
+services:
+  ai-factory:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./workspace:/app/workspace
